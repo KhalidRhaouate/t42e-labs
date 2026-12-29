@@ -37,5 +37,5 @@ If you reference or adapt material from this hub or repository, please credit th
 
 **Citation format:**
 ```text
-Rhaouate, K. (2026). <How-to/Guide/Resource Title>. T42E — Tools For Efficient Engineering. <Page URL> (Accessed: YYYY-MM-DD).
+Rhaouate, K. <Article/Resource Title>. T42E — Tools For Efficient Engineering. <Page URL> (Accessed: YYYY-MM-DD).
 ---
