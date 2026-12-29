@@ -1,6 +1,6 @@
 # 🧪 T42E Labs – Companion Code & Resources
 
-Welcome to **`t42e-tools`**, the open-source companion repository for **⚒ [T42E](khalidrhaouate@github.io/t42e) (Tools For Efficient Engineering)**.
+Welcome to **`t42e-labs`**, the open-source companion repository for **⚒ [T42E](khalidrhaouate@github.io/t42e) (Tools For Efficient Engineering)**.
 
 This repository holds Python scripts, SQL queries, C++ utilities, Octave scripts and LibreOffice Calc/Base templates referenced in articles on the main knowledge hub. Full step-by-step guides, theory, and walkthroughs live on the website rather than inside this repo.
 
@@ -38,5 +38,4 @@ If you reference or adapt material from this hub or repository, please credit th
 **Citation format:**
 ```text
 Rhaouate, K. (2026). <How-to/Guide/Resource Title>. T42E — Tools For Efficient Engineering. <Page URL> (Accessed: YYYY-MM-DD).
-
 ---
