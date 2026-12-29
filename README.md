@@ -9,7 +9,7 @@ This repository holds Python scripts, SQL queries, C++ utilities, Octave scripts
 
 ---
 
-## Repository Structure
+### Repository Structure
 
 | Folder | Contents |
 | :--- | :--- |
@@ -23,7 +23,7 @@ Each folder includes its own `README.md` with direct links back to the correspon
 
 ---
 
-## 🚀 How to Use These Tools
+### 🚀 How to Use These Tools
 
 1. Browse the folder matching your tech stack above.
 2. Check the folder's specific `README.md` for prerequisites and run instructions.
@@ -31,7 +31,7 @@ Each folder includes its own `README.md` with direct links back to the correspon
 
 ---
 
-## 📝 Citation & Credit
+### 📝 Citation & Credit
 
 If you reference or adapt material from this hub or repository, please credit the hub/author and include a link to the specific article or repository page used.
 
