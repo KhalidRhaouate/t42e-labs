@@ -19,7 +19,7 @@ This repository holds Python scripts, SQL queries, C++ utilities, Octave scripts
 | `𝄜 libreoffice/` | LibreOffice Calc/Base templates and Basic macros |
 | `🔢 octave/` | LibreOffice Calc/Base templates and Basic macros |
 
-Each folder includes its own `README.md` with quick-start usage and direct links back to the corresponding T42E article.
+Each folder includes its own `README.md` with direct links back to the corresponding T42E article.
 
 ---
 
