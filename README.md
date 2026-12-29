@@ -23,3 +23,20 @@ Each folder includes its own `README.md` with direct links back to the correspon
 
 ---
 
+## 🚀 How to Use These Tools
+
+1. Browse the folder matching your tech stack above.
+2. Check the folder's specific `README.md` for prerequisites and run instructions.
+3. Each tool folder links directly back to the corresponding **T42E article** for theory and step-by-step context.
+
+---
+
+## 📝 Citation & Credit
+
+If you reference or adapt material from this hub or repository, please credit the hub/author and include a link to the specific article or repository page used.
+
+**Citation format:**
+```text
+Rhaouate, K. (2026). <How-to/Guide/Resource Title>. T42E — Tools For Efficient Engineering. <Page URL> (Accessed: YYYY-MM-DD).
+
+---
