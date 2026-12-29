@@ -9,7 +9,7 @@ This repository holds Python scripts, SQL queries, C++ utilities, Octave scripts
 
 ---
 
-### Repository Structure
+### 📁 Repository Structure
 
 | Folder | Contents |
 | :--- | :--- |
