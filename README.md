@@ -41,3 +41,13 @@ Rhaouate, K. <Article/Resource Title>. T42E — Tools For Efficient Engineering.
 ```
 
 ---
+
+### ⭐ Support the Hub
+
+If this knowledge hub saves you time on the shop floor or in your projects:
+
+⭐ Star this repository - helps other engineers discover T42E
+
+🔗 Share the live hub with your team
+
+🐛 Open an issue if you spot an error
