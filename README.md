@@ -18,7 +18,7 @@ This repository holds Python scripts, SQL queries, C++ utilities, Octave scripts
 | [`C++ cpp/`](./cpp/) | C++ utilities, Small self-contained industrial engineering algorithms |
 | [`𝄜 libO/`](./libreoffice/) | LibreOffice Calc/Base templates, Basic macros and Python-UNO automation |
 | [`🔢 octave/`](./octave/) | GNU Octave Optimization, queueing, and numerical industrial engineering models |
-| [`🏗️ projects/`](./project/) | Cross-language complete mini-applications and integrated industrial engineering tools |
+| [`🏗️ projects/`](./projects/) | Cross-language complete mini-applications and integrated industrial engineering tools |
 
 Each folder includes its own `README.md` with direct links back to the corresponding T42E article.
 
