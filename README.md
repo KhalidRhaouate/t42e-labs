@@ -16,7 +16,7 @@ This repository holds Python scripts, SQL queries, C++ utilities, Octave scripts
 | [`🐍 python/`](./python/) | Standalone industrial engineering calculations, data cleaning, and utilities |
 | [`⛃ db-sql/`](./db-sql/) | SQL queries (SQLite, FireBird, DuckDB ...), analytics patterns and data schemas |
 | [`C++ cpp/`](./cpp/) | Standalone C++ utilities, Small self-contained performance benchmarks and industrial engineering algorithms |
-| [`𝄜 libreoffice/`](./libreoffice/) | LibreOffice Calc/Base templates, Basic macros and Python-UNO automation |
+| [`𝄜 libO/`](./libreoffice/) | LibreOffice Calc/Base templates, Basic macros and Python-UNO automation |
 | [`🔢 octave/`](./octave/) | GNU Octave Optimization, queueing, and numerical industrial engineering models |
 | [`🏗️ projects/`](./project/) | Cross-language complete mini-applications and integrated industrial engineering tools |
 
