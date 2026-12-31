@@ -13,11 +13,12 @@ This repository holds Python scripts, SQL queries, C++ utilities, Octave scripts
 
 | Folder | Contents |
 | :--- | :--- |
-| `🐍 python/` | Python scripts, unit tests, and Conda/Mamba `environment.yml` |
-| `⛃ sql/` | Reusable SQL queries (SQLite, FireBird, SQL queries) |
-| `C++ cpp/` | Standalone C++ utilities and CMake builds |
-| `𝄜 libreoffice/` | LibreOffice Calc/Base templates and Basic macros |
-| `🔢 octave/` | LibreOffice Calc/Base templates and Basic macros |
+| [`🐍 python/`](./python/) | Standalone industrial engineering calculations, data cleaning, and utilities |
+| [`⛃ db-sql/`](./db-sql/) | SQL queries (SQLite, FireBird, DuckDB ...), analytics patterns and data schemas |
+| [`C++ cpp/`](./cpp/) | Standalone C++ utilities, Small self-contained performance benchmarks and industrial engineering algorithms |
+| [`𝄜 libreoffice/`](./libreoffice/) | LibreOffice Calc/Base templates, Basic macros and Python-UNO automation |
+| [`🔢 octave/`](./octave/) | GNU Octave Optimization, queueing, and numerical industrial engineering models |
+| [`🏗️ projects/`](./project/) | Cross-language complete mini-applications and integrated industrial engineering tools |
 
 Each folder includes its own `README.md` with direct links back to the corresponding T42E article.
 
